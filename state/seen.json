@@ -349,6 +349,7 @@
   "https://medium.com/p/e71832fc4ef4"
  ],
  "Canva": [
+  "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
   "https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/",
   "https://www.canva.dev/blog/engineering/session-revocations-at-scale/",
   "https://www.canva.dev/blog/engineering/ai-interview-success/",
@@ -1502,6 +1503,7 @@
   "https://engineering.grab.com/crowdsourced-taxonomy-verification"
  ],
  "Hugging Face": [
+  "https://huggingface.co/blog/video-trainium3",
   "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
   "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
   "https://huggingface.co/blog/training-swarms",
@@ -2000,8 +2002,7 @@
   "https://huggingface.co/blog/dpo_vlm",
   "https://huggingface.co/blog/tpu-inference-endpoints-spaces",
   "https://huggingface.co/blog/sovereign-data-solution-case-study",
-  "https://huggingface.co/blog/datasets-filters",
-  "https://huggingface.co/blog/intel-protein-language-model-protst"
+  "https://huggingface.co/blog/datasets-filters"
  ],
  "Instagram": [
   "https://engineering.fb.com/?p=24735",
@@ -2015,6 +2016,7 @@
   "https://engineering.fb.com/?p=20545"
  ],
  "LINE (LY Corporation)": [
+  "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
   "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security",
   "https://techblog.lycorp.co.jp/ko/defcon-ctf-2026-finals",
   "https://techblog.lycorp.co.jp/ko/line-premium-call-recording",
@@ -3748,6 +3750,7 @@
   "https://slack.engineering/?p=17645"
  ],
  "Spotify": [
+  "https://engineering.atspotify.com/?p=7FtMaNu9UhMgadOZ3CY8Nr",
   "https://engineering.atspotify.com/?p=VsQexL3R0aKDShvONdB5w",
   "https://engineering.atspotify.com/?p=31BrflfI7gi4xKTIY3gvyK",
   "https://engineering.atspotify.com/?p=237nFrtnxxwGVhert3vmha",
@@ -4762,6 +4765,9 @@
   "https://medium.com/p/e94a904bbf9d"
  ],
  "당근마켓": [
+  "https://medium.com/p/042a562b9938",
+  "https://medium.com/p/16b483ca404b",
+  "https://medium.com/p/6cac42009e9a",
   "https://medium.com/p/6fceb1d2a5f7",
   "https://medium.com/p/545dfd2cfc4f",
   "https://medium.com/p/0a8f39c3b70b",
@@ -5414,8 +5420,8 @@
  ],
  "오늘의집 (버킷플레이스)": [
   "https://www.bucketplace.com/post/2026-10-29-오늘의집-self-service-data-analytics-구축기",
-  "https://www.bucketplace.com/post/2026-10-07-db-업무-어디까지-자동화할까-dbre의-두-가지-답",
   "https://www.bucketplace.com/post/2026-10-16-ai로-만든-앱-실제-서비스가-되려면-오늘의집-ai-개발-플랫폼-구축-오디세이",
+  "https://www.bucketplace.com/post/2026-10-07-db-업무-어디까지-자동화할까-dbre의-두-가지-답",
   "https://www.bucketplace.com/post/2026-09-21-정답-없는-제품-문제를-빠르게-푸는-법-오토태깅-개발기",
   "https://www.bucketplace.com/post/2026-08-30-data-playground-오늘의집-바이브-코딩-플랫폼",
   "https://www.bucketplace.com/post/2026-04-17-멀티-국가-앱에서-pretendard-jp-도입하기",
@@ -5665,6 +5671,8 @@
   "https://medium.com/p/7b09c0b2183b"
  ],
  "우아한형제들": [
+  "https://techblog.woowa.in/?p=28663",
+  "https://techblog.woowa.in/?p=28696",
   "https://techblog.woowa.in/?p=28589",
   "https://techblog.woowa.in/?p=28276",
   "https://techblog.woowa.in/?p=28538",
@@ -5749,6 +5757,7 @@
   "https://tech.inflab.com/202201-event-postmortem/"
  ],
  "채널톡": [
+  "https://tech.channel.io/kr/articles/71f36e1f",
   "https://tech.channel.io/kr/articles/978765a4",
   "https://tech.channel.io/kr/articles/d87a6773",
   "https://tech.channel.io/kr/articles/92cd237e",
@@ -6002,6 +6011,7 @@
   "https://toss.tech/article/52999"
  ],
  "플렉스 (flex)": [
+  "https://flex.team/blog/2026/11/29/flex-update-11-30",
   "https://flex.team/blog/2026/11/26/flex-ai-launch-webinar",
   "https://flex.team/blog/2026/11/18/dt-future-forum-esg",
   "https://flex.team/blog/2026/11/18/caio-techtrend-3",
